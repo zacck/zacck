@@ -16,9 +16,9 @@ I'm an embedded engineer in Cape Town, working on **cameras, image sensors and U
 Typical projects are small and clearly scoped, for example a one- to two-week camera bring-up sprint: working capture on your board, the device-tree overlay, and short documentation. I'm in Cape Town (UTC+2), which overlaps well with Europe. I also do Zephyr driver development and upstreaming, and architecture or code review.
 
 ## Find me
-- 📝 Blog: [gaiaochos.com](https://gaiaochos.com)
-- 📺 Debugging sessions: [youtube.com/@Gaiaochos](https://youtube.com/@Gaiaochos)
-- 💼 LinkedIn: [Zacck Osiemo](https://www.linkedin.com/in/zacck-osiemo-1755a41a2/)
+- Blog: [gaiaochos.com](https://gaiaochos.com)
+- Debugging sessions: [youtube.com/@Gaiaochos](https://youtube.com/@Gaiaochos)
+- LinkedIn: [Zacck Osiemo](https://www.linkedin.com/in/zacck-osiemo-1755a41a2/)
 
 <!---
 zacck/zacck is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
