@@ -5,7 +5,7 @@ I'm an embedded engineer in Cape Town, working on **cameras, image sensors and U
 **Available for contract projects** · zacck@gaiaochos.com
 
 ## What I do
-- **Camera and sensor bring-up**: device tree, drivers, capture pipelines and debugging (OV5640, IMX219, DVP/MIPI) on NXP and ST boards
+- **Camera and sensor bring-up**: device tree, drivers, capture pipelines and debugging on MCUs & FPGAs
 - **Zephyr driver development and upstreaming**
 - **USB video (UVC)** on microcontrollers
 - **Image signal processing and SIMD** (libmpix, Arm Helium)
